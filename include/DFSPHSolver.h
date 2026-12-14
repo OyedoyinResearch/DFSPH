@@ -31,7 +31,7 @@ public:
 
 
 private:
-	std::vector<Particle> _particles;
+	std::vector<Particle> _particles; 
     size_t _particle_num{};
     size_t _fluid_particle_num{};
 

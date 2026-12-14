@@ -112,6 +112,9 @@ void DFSPHSolver::simulate()
     copy_data_to_device();
     compute_density_alpha();
 
+    copy_data_to_host();
+    float a = 0;
+
     for (int i = 0; i < _framenum; ++i)
     {
         no_pressure_predict();
